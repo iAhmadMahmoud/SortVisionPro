@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SortVision Pro - Algorithm Visualizer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SortVision Pro</h1>
+            <p class="subtitle">Advanced Algorithm Visualizer</p>
+        </header>
+
+        <div class="controls-panel">
+            <div class="controls-grid">
+                <div class="control-group">
+                    <label for="algorithm">Algorithm</label>
+                    <select id="algorithm">
+                        <option value="quickSort">Quick Sort</option>
+                        <option value="mergeSort">Merge Sort</option>
+                        <option value="heapSort">Heap Sort</option>
+                        <option value="bubbleSort">Bubble Sort</option>
+                        <option value="selectionSort">Selection Sort</option>
+                        <option value="insertionSort">Insertion Sort</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="arraySize">Array Size: <span class="range-value" id="arraySizeValue">50</span></label>
+                    <input type="range" id="arraySize" min="10" max="200" value="50">
+                </div>
+
+                <div class="control-group">
+                    <label for="speed">Animation Speed: <span class="range-value" id="speedValue">50</span></label>
+                    <input type="range" id="speed" min="1" max="100" value="50">
+                </div>
+            </div>
+
+            <div class="control-group" style="margin-top: 1rem;">
+                <label for="manualInput">Manual Array Input (comma-separated numbers)</label>
+                <input type="text" id="manualInput" placeholder="e.g., 45, 23, 89, 12, 67, 34, 91, 56">
+            </div>
+
+            <div class="button-group">
+                <button class="btn-secondary" id="generateBtn">Generate Random Array</button>
+                <button class="btn-secondary" id="setManualBtn">Set Manual Array</button>
+                <button class="btn-primary" id="startBtn">Start Sorting</button>
+            </div>
+        </div>
+
+        <div class="stats-panel">
+            <div class="stat-card">
+                <div class="stat-label">Comparisons</div>
+                <div class="stat-value" id="comparisons">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Swaps</div>
+                <div class="stat-value" id="swaps">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Array Accesses</div>
+                <div class="stat-value" id="accesses">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Time Elapsed</div>
+                <div class="stat-value" id="timeElapsed">0ms</div>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="visualizer"></canvas>
+        </div>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color unsorted"></div>
+                <span>Unsorted</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color comparing"></div>
+                <span>Comparing</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color sorted"></div>
+                <span>Sorted</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color pivot"></div>
+                <span>Pivot</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="audio.js"></script>
+    <script src="algorithms.js"></script>
+    <script src="visualizer.js"></script>
+</body>
+</html>

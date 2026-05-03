@@ -1,0 +1,47 @@
+# Build Folders
+bin/
+obj/
+
+# Visual Studio files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vsscc
+*_i.c
+*_p.c
+*_h.h
+
+# VS Code settings
+.vscode/
+
+# Rider files
+.idea/
+
+# Runtime files
+*.log
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# NuGet
+*.nupkg
+.nuget/
+
+# OS Files
+Thumbs.db
+Desktop.ini
+
+# Local launch settings
+Properties/launchSettings.json
+
+# Visual Studio cache
+.vs/
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Dotnet watch
+.dotnet/
