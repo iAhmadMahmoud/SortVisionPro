@@ -2,6 +2,10 @@
 
 SortVision Pro is an interactive sorting algorithm visualizer built with ASP.NET Core, HTML, CSS, and JavaScript. It helps users explore and compare sorting algorithms via animated visuals, performance statistics, and custom input.
 
+![SortVision Pro Screenshot](assets/001.png)
+![SortVision Pro Screenshot](assets/002.png)
+![SortVision Pro Screenshot](assets/003.png)
+
 ## 🚀 Project Overview
 
 - **Static web UI** using `sorting-visualizer.html`, `style.css`, and `visualizer.js`
@@ -65,11 +69,7 @@ http://localhost:5000
 - The root endpoint returns `sorting-visualizer.html`.
 - The server includes a simple `/status` endpoint to verify the app is running.
 
-## 📌 Recommendations
 
-- Add a screenshot under `docs/` and update this README with a preview image.
-- Add more algorithms such as Radix Sort or Shell Sort.
-- Enable theme support or a dark mode option.
 
 ## 🧩 License
 
